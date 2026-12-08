@@ -13,16 +13,10 @@ franklin.pensize(2)
 franklin.penup() 
 franklin.goto(-35, 0)
 franklin.pendown()
-franklin.forward(70)
-franklin.left(60)
-franklin.forward(70) 
-franklin.left(60)
-franklin.forward(70) 
-franklin.left(60)
-franklin.forward(70)  
-franklin.left(60)
-franklin.forward(70) 
-franklin.left(60)
-franklin.forward(70)
+
+for i in range(6):
+    franklin.forward(70)
+    franklin.left(60)
+
 
 turtle.done ()
